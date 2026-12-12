@@ -1,5 +1,6 @@
-анализ приложений https://github.com/morluto/rea
-
+анализ приложений 
+https://github.com/morluto/rea
+https://github.com/aicodeking/leanrea
 
 
 
